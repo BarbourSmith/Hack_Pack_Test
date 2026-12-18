@@ -20,8 +20,8 @@
     },
     {
       "atomType": "Circle",
-      "x": 0.6,
-      "y": 0.5,
+      "x": 0.3677,
+      "y": 0.4929,
       "uniqueID": "id-7551",
       "ioValues": [
         {
@@ -29,12 +29,33 @@
           "ioValue": 10
         }
       ]
+    },
+    {
+      "atomType": "Extrude",
+      "x": 0.578,
+      "y": 0.2493,
+      "uniqueID": "id-7557",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "height",
+          "ioValue": 10
+        }
+      ]
     }
   ],
   "allConnectors": [
     {
-      "ap2Name": "number or geometry",
+      "ap2Name": "geometry",
       "ap1ID": "id-7551",
+      "ap2ID": "id-7557"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-7557",
       "ap2ID": "id-7549"
     }
   ],
